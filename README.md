@@ -1,10 +1,10 @@
 # Terraform Assignment: EC2, RDS MySQL and S3 on AWS
 
 ## Name
-BabarArif
+Kaleem Shabir
 
 ## Roll No
-SU92-BSCSM-S24-224
+SU92-BSCSM-S24-174
 
 ## Objective
 Use Terraform to create an EC2 instance, a MySQL RDS instance and an S3 bucket in the Asia Pacific (Sydney) region, `ap-southeast-2`.
